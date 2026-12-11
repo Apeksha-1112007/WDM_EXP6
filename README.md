@@ -73,5 +73,9 @@ sklearn to demonstrate Information Retrieval using the Vector Space Model.
     print("The highest rank cosine score is:", highest_rank_score)
 
 ### Output:
+<img width="1036" height="848" alt="image" src="https://github.com/user-attachments/assets/7666096d-3bc4-4d79-a7ea-131cf1eeea6c" />
+<img width="1037" height="548" alt="image" src="https://github.com/user-attachments/assets/6d95dc52-2ba4-4e41-acfb-633e6f1bd8ef" />
+<img width="1022" height="477" alt="image" src="https://github.com/user-attachments/assets/257e1cfc-fa25-4675-a559-6c2bc4e40ca0" />
 
 ### Result:
+Thus, Retrieval Using Vector Space Model in Python is successfully verified.
